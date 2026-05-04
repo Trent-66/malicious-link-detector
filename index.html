@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>PhishGuard Lite</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+    <h1>Malicious Link Detector</h1>
+
+    <input type="text" id="urlInput" placeholder="Paste link here...">
+    <button onclick="checkLink()">Analyze</button>
+
+    <div id="result"></div>
+  </div>
+
+  <script src="js/main.js"></script>
+  <link rel="stylesheet" href="css/main.css">
+  <div id="loader" class="hidden">
+  <p id="scanText">Initializing scan...</p>
+  <div class="progress-bar">
+    <div id="progress"></div>
+  </div>
+</div>
+</body>
+</html>
